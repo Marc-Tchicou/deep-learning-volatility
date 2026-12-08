@@ -1,0 +1,55 @@
+{
+  "model": "Heston",
+  "test_samples": 7500,
+  "test_missing_points_pct": 1.29,
+  "test_r2_standardised": 0.9996589766299007,
+  "test_rmse_vol_points": 0.11333272111214228,
+  "test_median_rel_error_pct": 0.13651532720203172,
+  "reference_time_per_surface_ms": 7.199491799929092,
+  "surrogate_time_per_surface_us": 0.26635340000211727,
+  "calibration_true_params": {
+    "v0": 0.04,
+    "theta": 0.06,
+    "kappa": 1.5,
+    "sigma": 0.6,
+    "rho": -0.7
+  },
+  "calibration": {
+    "trust_region": {
+      "time_s": 0.32,
+      "params": {
+        "v0": 0.0402,
+        "theta": 0.0599,
+        "kappa": 1.4929,
+        "sigma": 0.5984,
+        "rho": -0.6976
+      },
+      "rmse_vs_surrogate_vol_points": 0.05,
+      "rmse_repriced_vol_points": 0.03
+    },
+    "adam": {
+      "time_s": 2.14,
+      "params": {
+        "v0": 0.0402,
+        "theta": 0.0599,
+        "kappa": 1.493,
+        "sigma": 0.5984,
+        "rho": -0.6976
+      },
+      "rmse_vs_surrogate_vol_points": 0.05,
+      "rmse_repriced_vol_points": 0.03
+    }
+  },
+  "batch_calibration": {
+    "n_surfaces": 200,
+    "mean_time_s": 0.263,
+    "median_fit_rmse_vol_points": 0.04,
+    "median_abs_error": {
+      "v0": 0.0002,
+      "theta": 0.0003,
+      "kappa": 0.0251,
+      "sigma": 0.0033,
+      "rho": 0.003
+    }
+  }
+}

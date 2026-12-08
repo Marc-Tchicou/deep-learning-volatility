@@ -1,0 +1,79 @@
+{
+  "model": "rough Bergomi",
+  "test_samples": 7094,
+  "test_missing_points_pct": 16.64,
+  "test_r2_standardised": 0.9756038229377624,
+  "test_rmse_vol_points": 0.7210772425493225,
+  "test_median_rel_error_pct": 1.7119554042943328,
+  "reference_time_per_surface_ms": 12.962615600008576,
+  "surrogate_time_per_surface_us": 0.2619055000195658,
+  "calibration_true_params": {
+    "xi1": 0.055,
+    "xi2": 0.0659,
+    "xi3": 0.061,
+    "xi4": 0.039,
+    "xi5": 0.042,
+    "xi6": 0.0649,
+    "xi7": 0.0302,
+    "xi8": 0.0628,
+    "eta": 1.8,
+    "rho": -0.65,
+    "H": 0.12
+  },
+  "calibration": {
+    "trust_region": {
+      "time_s": 0.86,
+      "params": {
+        "xi1": 0.0466,
+        "xi2": 0.0399,
+        "xi3": 0.0484,
+        "xi4": 0.0207,
+        "xi5": 0.0218,
+        "xi6": 0.0628,
+        "xi7": 0.01,
+        "xi8": 0.01,
+        "eta": 1.4709,
+        "rho": -0.7066,
+        "H": 0.2301
+      },
+      "rmse_vs_surrogate_vol_points": 0.6,
+      "rmse_repriced_vol_points": 0.58
+    },
+    "adam": {
+      "time_s": 1.92,
+      "params": {
+        "xi1": 0.0466,
+        "xi2": 0.0399,
+        "xi3": 0.0484,
+        "xi4": 0.0207,
+        "xi5": 0.0218,
+        "xi6": 0.0628,
+        "xi7": 0.01,
+        "xi8": 0.01,
+        "eta": 1.4709,
+        "rho": -0.7066,
+        "H": 0.2301
+      },
+      "rmse_vs_surrogate_vol_points": 0.6,
+      "rmse_repriced_vol_points": 0.58
+    }
+  },
+  "batch_calibration": {
+    "n_surfaces": 200,
+    "mean_time_s": 0.358,
+    "median_fit_rmse_vol_points": 0.3,
+    "median_abs_error": {
+      "xi1": 0.0039,
+      "xi2": 0.0083,
+      "xi3": 0.0082,
+      "xi4": 0.011,
+      "xi5": 0.0119,
+      "xi6": 0.0154,
+      "xi7": 0.0155,
+      "xi8": 0.0213,
+      "eta": 0.0748,
+      "rho": 0.0296,
+      "H": 0.04
+    }
+  }
+}
